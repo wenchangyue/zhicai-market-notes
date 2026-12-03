@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-02
+更新日期：2026-12-03
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -172,6 +172,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [黄仁勋承认出轨、董事会启动调查，英伟达跌了 4%：真正的风险在华盛顿](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-09-nvidia-huang-probe/)
 - [黄仁勋走了，他反对的芯片法案少了最大阻力，英伟达要被装上定位吗？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-15-nvidia-chip-bills/)
 - [黄仁勋辞职当天，英伟达跌、博通和AMD大涨：AI的钱没走，只是换了座位](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-12-nvidia-huang-resigns-rotation/)
+- [黄金ETF GLD是什么？和买金条有什么区别、能长期拿吗：146个十年只赢19个，跌一半等了九年](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-03-gold-etf-gld/)
 - [黄金、金矿股、白银，长期该拿哪个？二十年金矿股垫底，只拿便宜的实物黄金｜ETF复利账本05](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-07-etf-gold-precious-metals/)
 - [黄金跌破3800美元创14个月新低，该抄底吗？美联储还要加息：黄金没失灵，底要等美联储停手](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-18-gold-14month-low/)
 <!-- AUTO-COMPANION-PAGES:END -->
