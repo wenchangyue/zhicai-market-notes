@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-04
+更新日期：2026-12-05
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -130,6 +130,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [纳指创历史新高，七成美股却在50日线下：这轮新高健康吗？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-10-05-index-high-narrow-breadth/)
 - [纳指比标普十年多赚八成，这个差距还会重演吗？12只标普与纳指ETF分红复投全对比｜ETF复利账本01](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-10-13-etf-sp500-nasdaq100/)
 - [纳指跌进调整，油价大跌也没救：AI 开始借钱了，甲骨文多付的利息是微软的近七倍](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-02-nasdaq-ai-bill/)
+- [罗素2000是什么？小盘股长期会跑赢大盘吗：IWM和标普26年都是八倍多，小盘溢价早就没了](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-05-russell-2000-small-caps/)
 - [美债收益率创2002年来新高后掉头：利率最紧的时候过去了吗](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-10-01-fed-pause-yields-2002-high/)
 - [美债收益率逼近5%，股市会跌吗？1962年以来3386周：收益率低时和股市同涨，通胀高时才压股价](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-30-treasury-yield-5pct/)
 - [美团财报解读：利润回来了，外卖大战打完了吗？核心业务只赚回战前四成，股价比高点低六成](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-29-meituan-profit-back/)
