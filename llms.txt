@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-05
+更新日期：2026-12-06
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -139,6 +139,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [美国消费突然降温，为什么不能直接押注降息？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-08-15-us-retail-sales-fed/)
 - [美联储为AI准备三种情景：AI泡沫真破了，降息救得了股市吗？2001年降息11次，纳指又跌一半](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-17-fed-ai-three-scenarios/)
 - [美联储加息后还要再加？股市、房贷和趋势交易怎么看](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-09-23-fed-hike-next-steps/)
+- [美联储加息股市一定跌吗？1983年以来8轮加息：一年后7轮在涨，涨幅只有平常一半](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-06-fed-hikes-stock-market/)
 - [美联储加息，股市一定跌吗？1983年以来八轮加息，一年后六轮上涨，怕的是被通胀追着加](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-16-fed-hike-stocks/)
 - [美股12月起23小时交易：夜里能交易，值得在夜里交易吗？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-10-03-us-23-hour-trading/)
 - [美股单日暴涨是见底信号吗？标普1950年以来54次大涨：八成在熊市里，19轮里12轮一年内又跌回去](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-23-big-up-day-bottom-signal/)
