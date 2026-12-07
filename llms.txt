@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-06
+更新日期：2026-12-07
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -60,6 +60,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [一个人对赌英国央行，赢了：索罗斯靠的不是看得准｜交易高手档案09](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-17-soros-reflexivity/)
 - [中央财政首次给房贷贴息：月供少两成，房价能止跌吗](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-09-29-china-mortgage-subsidy/)
 - [买个股还是买指数？美股100年近3万只股票：一半多一辈子亏钱，46家公司赚走一半财富](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-01-stocks-vs-index-century/)
+- [买美股ETF要交什么税？W-8BEN、股息税30%、遗产税6万美元门槛：VOO还是爱尔兰ETF](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-07-us-etf-tax-nonresident/)
 - [五万多美元变四千八百万，他靠研究还是运气？GameStop 头四倍是研究赚的｜交易高手档案07](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-03-keith-gill-gamestop/)
 - [保罗·都铎·琼斯：1987年股灾那个月赚62%，靠预测还是防守？普通人能学走什么｜交易高手档案12](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-03-paul-tudor-jones/)
 - [做空是什么？股票跌了也能赚钱，为什么普通人最好别做空个股](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-12-short-selling/)
