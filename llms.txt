@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-07
+更新日期：2026-12-08
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -48,6 +48,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [MACD金叉能买吗？76年标普数据：金叉买死叉卖，比一直拿着少赚一大截](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-17-macd-golden-cross/)
 - [Meta 现金流转负，还要发不能投票的新股：要钱，不交权](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-10-21-meta-class-c/)
 - [OpenAI 暂停最强模型训练：“全网植入自我复制提示词”说过头了，AI 算力链会被打断吗](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-09-27-openai-training-pause/)
+- [REITs是什么？房地产信托ETF VNQ能长期拿吗：22年只赚到标普一半，2008年跌七成多](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-08-reits-vnq/)
 - [RSI指标怎么用？跌破30就该抄底吗？33年数据：超买不用卖，超卖别急着抄底](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-14-rsi-indicator/)
 - [Salesforce财报：收入创新高，盘后却跌一成，比高点跌一半｜AI会吃掉卖软件的公司吗？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-02-salesforce-earnings/)
 - [SK hynix 40万亿回购：AI内存赚到的钱给了谁？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-08-20-skhynix-cash-allocation/)
