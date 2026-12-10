@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-09
+更新日期：2026-12-10
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -182,6 +182,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [达瓦斯：舞者一年半赚两百万？能学走的只有那张止损单｜交易高手档案04](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-10-27-nicolas-darvas/)
 - [通胀3.8%创三年半新高、消费却停了：美国要滞胀了吗？这不是滞胀，是降不下来的通胀](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-25-pce-stagflation/)
 - [道琼斯指数是什么？道指和标普500有什么区别：高盛分量是英伟达五倍多，看美股该看哪个](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-04-dow-jones-index/)
+- [错过股市最好的10天，收益少一半是真的吗？SPY 33年回测：最好的10天全在大跌里，恐慌卖出的人一天都没赶上](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-10-missing-best-days/)
 - [除息日前买股票能白赚分红吗？吃股息靠谱吗：871次除息，开盘就扣掉近九成，扣税后只有三成五赚钱](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-28-dividend-capture/)
 - [非农就业减少6000人，美联储下周还加息吗？通胀3.8%、工资只涨3%：就业坏消息不等于降息](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-04-jobs-fall-fed-hike/)
 - [韩国要救市了，国家队能把股市救回来吗？外资今年卖掉的，是救市基金的二十倍](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-22-korea-stabilization-fund/)
