@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-14
+更新日期：2026-12-15
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -123,6 +123,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [止损设多少合适？跌8%就卖，一个月内特斯拉近六成被打掉，可口可乐只有6%](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-10-stop-loss/)
 - [每周交易心得01｜尊重客观规律：跌三成去抄底，PayPal又跌了八成](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-10-insight01-respect-trend/)
 - [比特币ETF IBIT是什么？和直接买比特币有什么区别：高点买入的人，两种买法都亏了一半](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-27-bitcoin-etf-ibit/)
+- [比特币为什么又跌了？跌破4.5万美元，是美联储加息砸的吗：加息前已跌快四成，上一轮见底时还在加息](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-15-bitcoin-rate-hike-selloff/)
 - [比特币为何大涨？监管新进展、ETF回流，反弹还能持续吗](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-09-19-crypto-rally-outlook/)
 - [比特币是避险资产吗？股市大跌它比纳指跌得还狠：纳指大跌的日子，比特币八成跟着跌](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-22-bitcoin-safe-haven/)
 - [比特币暴跌创两年多新低：AI真能破解比特币吗？美国国安局警告、八大科技公司喊换锁｜量子计算](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-03-bitcoin-ai-crypto-scare/)
