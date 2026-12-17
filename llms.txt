@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-16
+更新日期：2026-12-17
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -153,6 +153,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [美债收益率逼近5%，股市会跌吗？1962年以来3386周：收益率低时和股市同涨，通胀高时才压股价](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-30-treasury-yield-5pct/)
 - [美团财报解读：利润回来了，外卖大战打完了吗？核心业务只赚回战前四成，股价比高点低六成](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-29-meituan-profit-back/)
 - [美国9月非农只增2.9万：就业要崩了吗？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-10-02-sept-jobs-29k/)
+- [美国总统周期是什么？总统任期第三年美股真的最好吗：1950年以来平均涨17%，2027年能闭眼买吗](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-17-presidential-cycle-stocks/)
 - [美国消费突然降温，为什么不能直接押注降息？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-08-15-us-retail-sales-fed/)
 - [美国要封杀开源AI模型吗？TRACE法案原文只管中国模型，AI监管真正的仗是谁付合规成本](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-13-ai-regulation-open-source/)
 - [美国银行股跌成熊市，是硅谷银行危机重演吗？地区银行ETF连跌12天创纪录，存款却比8月还多](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-16-regional-banks-bear-market/)
