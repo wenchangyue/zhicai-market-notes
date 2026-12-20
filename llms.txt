@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-19
+更新日期：2026-12-20
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -184,6 +184,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [股债再平衡有用吗？60/40组合24年回测：不调多赚一成七，股票却悄悄涨到九成](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-24-rebalancing-stock-bond/)
 - [股市大涨，垃圾债却在报警：CCC利差比关税大跌时还高，信用危机要来了吗？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-27-ccc-junk-spreads/)
 - [股票回购是好事吗？英特尔高价买回、低价卖出，英伟达花九百多亿美元股数只少2%](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-09-stock-buyback/)
+- [股票赚钱了什么时候卖？止盈怎么设：赚20%就卖、等回调再买，SPY 288个起点没有一次跑赢一直拿着](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-20-when-to-take-profit/)
 - [股票跌了一半还能涨回来吗？抄底腰斩股靠谱吗：标普500成分股971次腰斩，一年内回到高点不到两成](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-05-stock-halved-recovery/)
 - [腾讯财报：元宝没成、WorkBuddy成了，AI一个季度少赚150亿，这笔投入值不值？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-19-tencent-ai-workbuddy/)
 - [芯片股一天涨6%，见底了吗？苹果美光签85亿美元内存大单、特朗普称愿向中国多卖芯片，熊市大阳线一个月后涨跌各半](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-16-chip-rally-micron-apple/)
