@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-22
+更新日期：2026-12-23
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -83,6 +83,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [利空扎堆，美股为什么还涨？2年期美债一周涨37个基点：股市在反弹，债市在报警](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-14-stocks-vs-bonds-squeeze/)
 - [十倍股调研01｜十倍股在大涨之前长什么样？学术证据、七只牛股与幸存者偏差](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-18-tenbagger-01-early-traits/)
 - [半导体ETF跌了快四成还能买吗？SMH和SOXX算便宜吗：费城半导体8次大跌，一年后5次涨回、3次接着跌](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-13-semiconductor-etf-drawdown/)
+- [华尔街年底目标价准吗？标普500明年8900点能信吗：25年平均差14个点，跟每年闭眼写涨9%一样](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-23-year-end-price-targets/)
 - [卢拉逆袭、巴西股市一天跌近 14%：民调五五开，价格却押了一边](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-10-26-brazil-lula-market-shock/)
 - [另类ETF为什么大跌也跟着跌？IALT号称和大盘不相关，下半年跟跌从四分之一升到一半](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-19-alt-etf-falls-with-market/)
 - [只买美国赢了十年，这个规律会反过来吗？11只全球、国际、新兴市场与美国ETF分红复投全对比｜ETF复利账本02](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-10-17-etf-us-vs-global/)
