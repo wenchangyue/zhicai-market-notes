@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-27
+更新日期：2026-12-28
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -121,6 +121,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [我的看法｜黄仁勋为什么自己认婚外情？背后可能不只是桃色新闻](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-11-huang-affair-opinion/)
 - [戴尔AI服务器订单609亿美元：利润真变厚了吗？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-09-01-dell-ai-server-orders/)
 - [戴尔财报解读：AI订单积压1323亿美元创纪录，股价为什么跌了一半？订单不是钱](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-25-dell-ai-backlog/)
+- [打仗时美股会跌吗？美军空袭古巴，股票该卖吗：1941年以来17次冲突，12次一年后是涨的，跌得最惨那次断了油](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-28-war-and-stocks/)
 - [打板能长期赚钱吗？A股十年回测：封住的板次日平均涨1.5%，可散户买到的多是炸板，平均亏近5%](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-20-limit-up-board-strategy/)
 - [拆股是利好吗？拆股后股价会涨吗：357次拆股，拆前快九成跑赢大盘，拆后一年不到一半](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-27-stock-split/)
 - [拉里·威廉姆斯：期货大赛一年11376%，靠秘籍还是重仓？普通人能学走什么｜交易高手档案11](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-01-larry-williams/)
