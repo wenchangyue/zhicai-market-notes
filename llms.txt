@@ -209,6 +209,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [英伟达被SEC查账、季报推迟，一天跌14%，股票还能拿吗？2006年它也被查过，股价涨了五成](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-21-nvidia-sec-accounting-probe/)
 - [英伟达财报解读：营收翻倍还超预期，为什么不算错杀？英伟达开始替客户垫钱，1180亿担保写在财报里](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-17-nvidia-q3-fy27-earnings/)
 - [英特尔营收涨两成、股价一天跌近三成：AI 抢走了内存，明年还要多花钱](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-10-30-intel-cash-flow-crash/)
+- [莫德纳今年涨到8倍，2021年高点买的人为什么还亏一半？癌症疫苗是真的，股价却跑到了药前面](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-28-moderna-comeback/)
 - [董事会据报要换掉黄仁勋，英伟达盘后跌近9%：没有他，英伟达还值这个价吗？](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-11-nvidia-board-oust/)
 - [融资买股票，跌多少会被强平？借一半，跌三分之一券商就能替你卖](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-11-margin-trading/)
 - [被止损后还能再买回来吗？](https://wenchangyue.github.io/zhicai-market-notes/episodes/stop-and-reentry/)
