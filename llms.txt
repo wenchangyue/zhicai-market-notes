@@ -6,7 +6,7 @@
 YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 作者：Wenchang Yue（老岳）
 语言：简体中文
-更新日期：2026-12-31
+更新日期：2027-01-01
 ## 主要页面
 
 - [趋势交易、AI 与风险控制](https://wenchangyue.github.io/zhicai-market-notes/trend-trading/)
@@ -135,6 +135,7 @@ YouTube：https://www.youtube.com/channel/UCJzXJ6OJCOLtK4OvHvjd7EA
 - [有一笔钱，一次性买入还是分批定投？SPY 286个起点回测：一次性四次赢三次｜ETF复利账本](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-28-lump-sum-vs-dca/)
 - [期权是什么？买期权为什么多半亏钱：巴菲特骂它是金融杀伤性武器，自己却卖期权收了49亿美元](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-26-options-buyers/)
 - [杠杆ETF是什么？TQQQ三倍杠杆能长期拿吗？十六年涨近三百倍，2022年一年跌掉八成](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-13-leveraged-etf/)
+- [标普连跌四个月，2027年美股还会跌吗？全年跌了八个月却涨6%，1928年以来头一回：该看的是利润和利率](https://wenchangyue.github.io/zhicai-market-notes/episodes/2027-01-01-sp500-four-down-months/)
 - [欧奈尔CAN SLIM：方法全公开，照着做的人赚到钱了吗？照他报纸榜单选股的ETF十一年只涨两成，大盘涨3倍｜交易高手档案15](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-17-william-oneil-canslim/)
 - [止损设多少合适？跌8%就卖，一个月内特斯拉近六成被打掉，可口可乐只有6%](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-11-10-stop-loss/)
 - [死叉是什么？标普500年内首次死叉，该卖股票吗：1950年以来38次，30次卖了再买回来反而更贵](https://wenchangyue.github.io/zhicai-market-notes/episodes/2026-12-30-death-cross/)
